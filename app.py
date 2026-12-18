@@ -25,7 +25,7 @@ app.register_blueprint(proc_cursor_bp)
 
 @app.route('/')
 def start():
-    return "started test"
+    return "started test 1"
 
 @app.route('/login', methods=['POST'])
 def login():
